@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "supabase": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@supabase/mcp-server-supabase@latest",
+        "--read-only",
+        "--project-ref=hcmyxaunjotqykztryzu"
+      ],
+      "env": {
+        "SUPABASE_ACCESS_TOKEN": "your-personal-access-token",
+        "SUPABASE_URL": "https://hcmyxaunjotqykztryzu.supabase.co",
+        "SUPABASE_SERVICE_ROLE_KEY": "your-service-role-key"
+      }
+    }
+  }
+}

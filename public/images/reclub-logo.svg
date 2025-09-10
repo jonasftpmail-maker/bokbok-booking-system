@@ -1,0 +1,14 @@
+<svg width="32" height="32" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFC947"/>
+      <stop offset="100%" stop-color="#FFB800"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Background circle -->
+  <circle cx="50" cy="50" r="48" fill="url(#bg-gradient)" stroke="#4F46E5" stroke-width="4"/>
+  
+  <!-- Letter R design -->
+  <path d="M25 20 L25 80 L45 80 L45 55 L55 55 L70 80 L85 80 L67 52 C75 50 80 44 80 35 C80 24 72 20 60 20 L25 20 Z M45 35 L45 30 L60 30 C65 30 65 35 60 35 L45 35 Z" fill="#4F46E5" stroke="#4F46E5" stroke-width="2" stroke-linejoin="round"/>
+</svg>
